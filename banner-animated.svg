@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Duy Khanh — Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"><stop offset="0.35" stop-color="#172554"/>
+      <stop offset="0.65" stop-color="#581c87"/><stop offset="1" stop-color="#9d174d"/>
+      <animate attributeName="x1" values="0;0.25;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.75;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".65"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#f472b6" stop-opacity=".6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="30" fill="url(#bg)"/>
+  <circle r="250" fill="url(#g1)"><animate attributeName="cx" values="1040;950;1040" dur="7s" repeatCount="indefinite"/><animate attributeName="cy" values="20;90;20" dur="7s" repeatCount="indefinite"/></circle>
+  <circle r="240" fill="url(#g2)"><animate attributeName="cx" values="80;170;80" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="340;270;340" dur="9s" repeatCount="indefinite"/></circle>
+  <g fill="#fff">
+    <circle cx="760" cy="60" r="3"><animate attributeName="opacity" values="1;.15;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="110" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="1020" cy="70" r="3.5"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="170" r="2.5"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="290" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="70" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="none" stroke="#fff" stroke-opacity=".13">
+    <path d="M790 360 L950 0 L1040 0 L880 360Z"/><path d="M940 360 L1100 0 L1170 0 L1010 360Z"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="86" font-size="25" font-weight="700" letter-spacing="6" fill="#67e8f9">HELLO WORLD, I'M</text>
+    <text x="68" y="170" font-size="72" font-weight="850" fill="#fff">Duy Khánh</text>
+    <rect x="72" y="194" width="470" height="8" rx="4" fill="url(#accent)">
+      <animate attributeName="width" values="330;520;330" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="250" font-size="31" font-weight="650" fill="#e0e7ff">Software Developer · Frontend → Fullstack</text>
+    <text x="72" y="296" font-size="22" fill="#cbd5e1">React · TypeScript · Java · Spring Boot · Docker · AI workflows</text>
+  </g>
+  <g font-family="Consolas, monospace" font-weight="700">
+    <text x="930" y="155" font-size="64" fill="#22d3ee">&lt;/&gt;
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="1025" y="245" font-size="54" fill="#fb7185">{ }
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 14;0 0" dur="3.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="850" y="300" font-size="34" fill="#a78bfa">=&gt;
+      <animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="2.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
